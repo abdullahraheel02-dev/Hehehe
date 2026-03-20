@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eid Mubarak ❤️</title>
+    <style>
+        body { margin: 0; font-family: 'Poppins', sans-serif; background: #ffffff; color: #000000; text-align: center; }
+        .section { display: none; min-height: 100vh; padding: 20px; flex-direction: column; align-items: center; justify-content: center; box-sizing: border-box; }
+        .active { display: flex; animation: fadeIn 0.8s; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        h1 { color: #d4af37; font-size: 2rem; margin-bottom: 20px; }
+        .btn { background: #000000; color: #ffffff; padding: 15px 25px; border-radius: 50px; text-decoration: none; font-weight: bold; margin: 10px; border: none; cursor: pointer; font-size: 1rem; }
+        .btn-red { background: #ff4d4d; }
+        #dushman-page { background: #fff5f5; }
+        .bubu-img { width: 220px; border-radius: 15px; margin-bottom: 20px; }
+        .urdu-text { font-size: 1.2rem; line-height: 1.8; color: #333; white-space: pre-line; margin: 20px 0; direction: rtl; }
+        .para-text { font-size: 1rem; line-height: 1.6; color: #444; max-width: 500px; text-align: justify; background: #fdfdfd; padding: 20px; border-radius: 15px; border: 1px solid #eee; margin-bottom: 20px; }
+        .love-text { font-size: 2.2rem; font-weight: bold; color: #ff4d6d; }
+    </style>
+</head>
+<body>
+
+    <div id="page1" class="section active">
+        <h1>Select One Option ❤️</h1>
+        <button class="btn" onclick="showPage('eid-page')">Abdullah ki jaan hai? ❤️</button>
+        <button class="btn btn-red" onclick="showPage('dushman-page')">Dushman 🔪</button>
+    </div>
+
+    <div id="dushman-page" class="section">
+        <img src="https://media.tenor.com/79_CqRsh7XgAAAAM/panda-bubu.gif" class="bubu-img">
+        <h1 style="color: #d63031;">Aap ye open nahi kar sakte! 😤</h1>
+        <p>Bhag jao yahan se!</p>
+        <button class="btn" onclick="showPage('page1')">Wapis Jao</button>
+    </div>
+
+    <div id="eid-page" class="section">
+        <h1>🌙 CHAND RAAT MUBARAK ❤️</h1>
+        <div class="urdu-text">
+            سـب سے پـہلے میـرے چـاند سے ٹکـڑے کو عیـد کا چـاند مبـارک🌛✨🌹🤌🏻
+            عید کا دن ہے گلے ہم کو لگا کر ملیئے
+            رسمِ دنیا بھی ہے، موقع بھی ہے، دستور بھی ہے
+        </div>
+        <button class="btn" onclick="showPage('para-page')">Next ✨</button>
+    </div>
+
+    <div id="para-page" class="section">
+        <div class="para-text">
+            My beloved, every single day with you feels like the most beautiful chapter of a love story written just for us. From the moment you entered my life, you became my light in the darkest times, my calm in the storm, and my endless source of happiness. Your love has touched the deepest corners of my heart, teaching me what it truly means to be loved and cherished. When I see your smile, the world feels brighter; when I hear your laughter, my soul dances with joy. You are not only my partner but also my safe place, my strength, my comfort, and my greatest blessing. Forever and always, you are my one and only, my true love, my soulmate.
+        </div>
+        <button class="btn" onclick="showPage('last-page')">Last One ❤️</button>
+    </div>
+
+    <div id="last-page" class="section">
+        <h1>Dua for You 🤲🏻</h1>
+        <p>Allah pak apki zindagi ki har khuwahish arzoo or dua pori farmaye. Ameen Sumameen🫂🤲🏻💞</p>
+        <div class="love-text">I LOVE YOU ❤️</div>
+    </div>
+
+    <script>
+        function showPage(pageId) {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach(sec => sec.classList.remove('active'));
+            document.getElementById(pageId).classList.add('active');
+            window.scrollTo(0,0);
+        }
+    </script>
+</body>
+</html>
